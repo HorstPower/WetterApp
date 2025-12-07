@@ -1,0 +1,5 @@
+Farbe : #FF462F
+liniendicke : 1pt
+Breite: 90px
+Höhe: 90px
+canvas : 100x100px

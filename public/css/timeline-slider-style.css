@@ -1,0 +1,171 @@
+:root {
+  --background-color: gray;
+  --light-shades-color: #CBCEBF;
+  
+  --light-accent-color: #70988F;
+  --main-color: #93B4CD;
+  --dark-accent-color: #44413F;
+  --dark-shades-color: #C95D44;
+  --sidebar-main-color: #0A2024;
+
+  --aside-width: 64px;
+  --nav-height: 2px;
+}
+
+body{
+  user-select: none;
+}
+
+timeline-slider{
+  box-sizing: border-box;
+  position: fixed;
+  left: calc(var(--aside-width) + 2px);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 40px;
+  height: 320px;
+  list-style: none;
+}
+
+/* + Buttons */
+
+timeline-plus-button {
+  display: block;
+  width: 65%;
+  opacity: 0.2;
+  margin-bottom: 0.25px;
+}
+
+
+#__timeline-plus--bottom{
+  transform: rotate(180deg);
+}
+
+.button-aktiv {
+  opacity: 1;
+}
+
+.button-aktiv:hover {
+  filter: brightness(1.2);
+}
+.button-aktiv:active {
+  filter: brightness(0.8);
+}
+
+/* Slider Line */
+
+slider-line-div{
+  display: flex;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+vertical-line{
+  display: block;
+  height: 100%;
+  width: 4px;
+  background-color: #dbdbdb;
+  border-radius: 6px;
+}
+
+#timeline-entries-container {
+  position: absolute;
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow-y: hidden;
+}
+
+#timeline-entries-container>li {
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  height: 6px;
+}
+
+#timeline-entries-container>li>hr {
+  margin: 0;
+  width: 16px;
+  background-color:#dbdbdb;
+  border-radius: 5px;
+}
+
+.timeline-date>span {
+  display: none;
+}
+
+#timeline-entries-container>.timeline-date.kw_beforeSelected>hr {
+  width: 20px;
+}
+
+#timeline-entries-container>.timeline-date.kw_afterSelected>hr {
+  width: 20px;
+}
+
+/* Slider Flag  */
+
+slider-flag {
+  position: absolute;
+  left: 5px;
+  width: 58px;
+  height: 34px;
+  background-color: #C95D44;
+  border-radius: 0 8px 8px 0;
+  transition: width 200ms;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+slider-flag:hover {
+  transition: width 150ms;
+  width: 110px;
+}
+
+slider-flag>span {
+  position: absolute;
+  font-family: Calibri, 'Trebuchet MS', sans-serif;
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+slider-flag>#text-week {
+  left: 14px;
+  font-size: 24px;
+  white-space: nowrap;
+}
+
+slider-flag>#text-year { 
+  right: 10px;
+  font-size: 20px;
+  opacity: 0;
+}
+
+slider-flag:hover>#text-year { 
+  opacity: 1;
+  transition: opacity 0.4s;
+  pointer-events: none;
+  display: block; 
+} 
+
+/* Mouse Icon */
+
+mouse-icon-field {
+  position: absolute;
+  left: -20px;
+  width: 80px;
+  height: 100%; 
+}
+

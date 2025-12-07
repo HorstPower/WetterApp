@@ -1,0 +1,105 @@
+:root {
+  --background-color: gray;
+  --light-shades-color: #CBCEBF;
+  --light-accent-color: #70988F;
+  --main-color: #93B4CD;
+  --dark-accent-color: #44413F;
+  --dark-shades-color: #C95D44;
+  --sidebar-main-color: #0A2024;
+
+  --gallery-seperator-color: rgb(153, 153, 153);
+  --addArchiv-background: hsl(0, 0%, 55%);
+
+  --aside-width: 64px;
+}
+
+body {
+    margin: 0;
+    box-sizing: border-box;
+    background-color: var(--background-color);
+}
+
+/* Navileiste */
+aside {
+    position: fixed;
+    width: var(--aside-width);
+    height: 100%;
+    background-color: var(--sidebar-main-color);
+    box-shadow: 2px 0 0 0 var(--dark-shades-color);
+    z-index: 200;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.divO {
+  padding-top: 8px;
+  height: 200px;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.divU {
+  height: 140px;
+  width: 100%;
+  padding-bottom: 8px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+aside button {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+
+    border: none;
+    background: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+aside button:hover {
+    background: var(--dark-accent-color);
+    border-radius: 10px;
+}
+
+aside img {
+    width: 38px;
+    height: auto;
+}
+
+aside .iconWeather {
+    width: 45px;
+    height: auto;
+}
+
+aside .iconWeather {
+    width: 45px;
+    height: auto;
+}
+
+
+
+/* MainBereich */
+main {
+  position: absolute;
+  left: var(--aside-width);
+  width: calc(100% - var(--aside-width));
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}

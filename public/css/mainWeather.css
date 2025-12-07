@@ -1,0 +1,305 @@
+:root{
+    /* Kopie aus defaultStyle */
+  --background-color: gray;
+  --light-shades-color: #CBCEBF;;
+  --light-accent-color: #70988F;
+  --main-color: #93B4CD;
+  --dark-accent-color: #44413F;
+  --dark-shades-color: #C95D44;
+  --sidebar-main-color: #0A2024;
+
+
+  --BackgroundWidget: rgb(247, 247, 247);
+  --TagFarbe: rgb(84, 153, 149);
+  --Tempdiagonale: rgb(100,100,100);
+
+  --FarbenTempKalt: #199DD3;
+  --FarbeTempNormal: #FCA94B;
+  --FarbeTempWarm: #ED3B05;
+
+  --FarbenWindLow: #1ca7de;
+  --FarbeWWindMiddle: #ffac4e;
+  --FarbeWindStorm: #fb3e04;
+
+  /* -- Buttons */
+  --sidebar-main-color: #0A2024;
+}
+
+/* Anzeige welche Stadt aktuell */
+#show-city {
+  width: 160px;
+  height: 40px;
+  position: absolute;
+  right: 50px;
+  top: 50px;
+  border-radius: 8px;
+  background-color: var(--BackgroundWidget);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#show-city>p {
+  box-sizing: border-box;
+  color: var(--TagFarbe);
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+/* Refreshbutton | Save  Wetter von Api laden */
+
+.field-Buttons{
+  position: absolute;
+  top: 50px;
+  left: 0;
+  height: 120px;
+  width: 60px;
+  background-color: var(--dark-shades-color);
+  border-radius: 0 12px 12px 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.mainWeatherBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+
+}
+
+.mainWeatherBtn>button {
+  padding: 0;
+  background-color: var(--sidebar-main-color);
+  border-color: var(--sidebar-main-color);
+  width: 48px;
+  height: 100%;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.mainWeatherBtn>button>img {
+
+  margin: 6px;
+}
+
+.mainWeatherBtn>button:hover {
+  filter:brightness(1.6)
+}
+.mainWeatherBtn>button:active {
+  filter:brightness(1)
+}
+
+.mainWeatherBtn>div{
+  margin-left: 10px;
+  padding: 6px;
+  height: 12px;
+  position: relative;
+  display:  none;
+  align-items: center;
+  background-color: var(--BackgroundWidget);
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.mainWeatherBtn>div>p {
+  font-size: small;
+  margin: 0;
+  display: block;
+}
+
+
+/* Datumsanzeige */
+#weekday-date {
+  display: block;
+  position: absolute;
+  height: 80px;
+  width: 100%;
+  top: -25px;
+  background-color: rgb(135, 135, 135);
+  border-radius: 12px;
+
+  display: flex;
+}
+
+#weekday-date > div{
+  display: block;
+  top: 0;
+  margin: 0 6px 0 6px;
+  width: 120px;
+  display: flex;
+  justify-content: center;
+}
+
+#weekday-date > div >h3 {
+  position: absolute;
+  margin: 0;
+  align-items: center;
+  font-size: 22px;
+  color: var(--sidebar-main-color);
+}
+
+
+/* --- Weather-Card --- */
+/* Wetter und Witterung */
+#mainWeatherCard {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#weather-widget{
+  position: relative;
+
+  display: flex;
+  justify-content: space-between;
+
+  /* Grauer Kasten */
+  width: auto;
+  height: auto;
+  background-color: var(--BackgroundWidget);
+  border-radius: 16px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02); 
+  
+}
+
+/* EinzelCard */
+#weather-widget > div {
+  user-select: none;
+  cursor: default;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  width: 120px;
+  margin: 6px;
+}
+
+/* Wochentag beschriftung */
+#weather-widget > div > h2 {
+  color: var(--TagFarbe);
+  font-family: 'Times New Roman', Times, serif, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+  
+.WetterIcon {
+  cursor: pointer;
+  height: 80px;
+  width: auto;
+  margin: 0 auto 0 auto;
+}
+  
+/* --- Temperatur --- */
+.temperaturContainer{
+  position: relative;
+  margin-bottom: 6px;
+  height: 72px;
+}
+
+/* Temperatur allgemein */
+.temperaturContainer > input {
+  font-family: 'Times New Roman', Times, serif, Helvetica, sans-serif;
+  font-size: 30px;
+  width: 40px;
+  border: none;
+  font-weight: bold;
+  text-align: center;
+  position: absolute;
+  background-color: var(--BackgroundWidget);
+  border-radius: 8px;
+}
+
+
+/* Obere Zahl */
+.temperaturContainer > input:first-child {
+  margin-top: 0;
+  top: 0;
+  right: 50%;
+}
+
+/* Untere Zahl */
+.temperaturContainer > input:last-child {
+  margin-bottom: 0;
+  bottom: 0px;
+  left: 50%;
+}
+/* Diagonale zwischen den Temperaturzahlen */
+.temperaturContainer > hr {
+  background-color: var(--Tempdiagonale);
+  border: none;
+  height: 3px;
+  position: absolute;
+  width: 40%;
+  left: 30%;
+  top: 40%;
+  transform:rotate(-45deg);
+}
+
+/* Die 3 Farben der TemperaturZahlen */
+.kalt   { color : var(--FarbenTempKalt);  }
+.normal { color : var(--FarbeTempNormal); } 
+.warm   { color : var(--FarbeTempWarm);   }
+    
+
+/* WindContainer */
+.Wind {
+  position: relative;
+  margin: 6px auto 0px auto;
+  width: 80px;
+  height: 50px;
+}
+
+/* WindHose */
+.Wind > img {
+  position: absolute;
+  left: 30px;
+  bottom: 0;
+  margin-bottom: 6px;
+  
+  height: 42px;
+  width: auto;
+}
+
+/* WindZahl */
+.Wind > input{
+  position: absolute;
+  left: -4px;
+  bottom: 0;
+  margin-bottom: 0;
+
+  width: 28px;
+  border: none;
+  background-color: var(--BackgroundWidget);
+
+  text-align: right;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Windeinheit km/h */
+.Wind > p{
+  position: absolute;
+  right: 14px;
+  bottom: 0;
+  margin-bottom: 2px;
+  
+  color: gray;
+  font-size: 15px;
+}
+
+/* Die 3 Farben der Windskala */
+.low    { color : var(--FarbenWindLow);  }
+.middle { color : var(--FarbeWWindMiddle); } 
+.storm  { color : var(--FarbeWindStorm);   }

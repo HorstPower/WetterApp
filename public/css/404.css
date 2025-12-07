@@ -1,0 +1,36 @@
+/* Din A4 Ansicht */
+.page {
+  position: relative;
+  width: 100mm;
+  height: 142mm;
+  padding: 5mm;
+
+  background: white;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.5);
+}
+
+#notFoundIcon{
+  width: 40%;
+  height: auto;
+  display: flex;
+  margin: 150px auto 35px auto;
+}
+
+#notFound {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+h1{
+  margin-left: 10px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2{
+  margin-left: 10px;
+}
